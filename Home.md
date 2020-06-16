@@ -83,20 +83,30 @@ expected much higher accuracy.
 5 Stacking of Random Forest with XGBoost:
 Classification of defects first done with Random Forest and afterward which is classified with the help
 of XGBoost. As a result, the accuracy of 93.33% is obtained.
-Chapter 6: Experimental Results and Analysis
+
+ # Experimental Results and Analysis
 
 Advanced algorithm was applied to obtain better results. The processing time, accuracy and model Size
 are as follows:
 
-6.1 Comparison Table:
+ **Comparison Table:**
+
 Model           Processing Time(s) Accuracy (%) Model Size (MB)
+
 Random Forest         2.68            90            68
+
 SVM                   3.11            96            465
+
 XGboost               1.96            94.3           1
+
 Adaboost              2.05            77.2         0.168
+
 Stack(SVC+RF)         2.83            96.94         406
+
 Stack(RF+KNN)         3.1             96.11         750
+
 Stack(RF)             2.68            93.33         35
+
 As we can see that we get best accuracy with Stack(SVC+RF) which is 96.94% with model size 406MB
 but after time when we increase our dataset with the time its slowly start losses its accuracy with time
 due which after some time we start getting wrong answers due to data overfitting where as
