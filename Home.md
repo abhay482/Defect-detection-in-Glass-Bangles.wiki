@@ -1,4 +1,4 @@
-**#  Degine of Project**
+# ** Degine of Project**
 
 1. We take a image as a Input from the user.
 2. Now, we normalize the image to remove the colors the image.
@@ -10,6 +10,7 @@ and make it suitable to store it.
 7. We take the majority answer we get from it and print the output.
 
 **Summary of Algorithms for defect detection:**
+
 **1 Random Forest:**
 Random forests are a way of averaging multiple deep decision trees, trained on different parts of the
 same training set, with the goal of reducing the variance. This comes at the expense of a small increase
