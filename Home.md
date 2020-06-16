@@ -1,4 +1,4 @@
-#** Degine of Project**
+**#  Degine of Project**
 
 1. We take a image as a Input from the user.
 2. Now, we normalize the image to remove the colors the image.
